@@ -1,0 +1,11 @@
+# Clion artifacts
+.idea/
+cmake-build-debug/
+
+# Build artifacts
+*.o
+*.exe
+
+# OS-spesific
+.DS_Store
+Thumbs.db

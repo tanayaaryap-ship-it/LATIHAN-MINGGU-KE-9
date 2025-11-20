@@ -1,0 +1,3 @@
+C:/Users/yoyop/OneDrive/Documents/Tugas Kuliah/tugas/Alpro/word/MDL_W9_027/CreateStudentArchive/cmake-build-debug/CMakeFiles/CreateStudentArchive.dir
+C:/Users/yoyop/OneDrive/Documents/Tugas Kuliah/tugas/Alpro/word/MDL_W9_027/CreateStudentArchive/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/yoyop/OneDrive/Documents/Tugas Kuliah/tugas/Alpro/word/MDL_W9_027/CreateStudentArchive/cmake-build-debug/CMakeFiles/rebuild_cache.dir
